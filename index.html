@@ -1,11 +1,40 @@
 <!DOCTYPE html>
-<html lang="esp">
+<html lang="es">
     <head>
 <meta charset="UTF-8">
 <title>pagina practica</title>
-
+ <link rel="stylesheet" href="css/styles.css" media="screen">
 </head>
 <body>
      <H2>Formulario practica</H2>
+    <form name="cuestionario"  enctype="application/x-www-form-urlencoded">
+        <fieldset>
+<div class="">
+    <label>Nombre Completo</label>
+    <input  type="text" id="txtname" maxlength="20" size="40" required autofocus>
+</div>
+<br>
+<div>
+<label>Email</label>
+<input type="text" id="txtemail" maxlength="35" size="45" required>
+</div>
+<br>
+<div>
+<label>telefono</label>
+<input type="text" id="txttel"  maxlength="20" size="30" required>
+</div>
+<br>
+<div>
+    <label>cédula</label>
+    <input type="text" id="txtced"  maxlength="20" size="40" required>
 
+</fieldset>
+    </form>
+<br>
+<div>
+            <a href="#" id="btnGuardar">Guardar</a>
+            <a href="#" id="btnMostrar">Mostrar</a>
+        </div>
      </body>
+     </html>
+     
